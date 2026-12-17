@@ -5,7 +5,7 @@ export type Product = (typeof data.products)[number] & {
 };
 export type Service = (typeof data.services)[number];
 export const api =
-  process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api/v1";
+  process.env.NEXT_PUBLIC_API_URL || "http://localhost:5051/api/v1";
 export async function get<K extends keyof typeof data>(
   key: K,
 ): Promise<(typeof data)[K]> {

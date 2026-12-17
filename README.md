@@ -19,7 +19,7 @@ npm run seed -w server
 npm run dev -w server
 ```
 
-In another terminal run `npm run dev -w client`. The example environment uses [port 3077](http://localhost:3077) for Next and [port 5000](http://localhost:5000/api/v1/health) for Express. If another service uses 5000, change PORT and NEXT_PUBLIC_API_URL together. Restart after environment changes.
+In another terminal run `npm run dev -w client`. The application defaults to [port 3077](http://localhost:3077) for Next and [port 5051](http://localhost:5051/api/v1/health) for Express. The example files may override the API port. Keep PORT and NEXT_PUBLIC_API_URL aligned. Restart after environment changes.
 
 The local verification environment in this workspace uses 127.0.0.1 on ports 3077, 5051 and 27381. Test records live in a temporary database. To restart that database on this Mac while the directory still exists, run the following in its own terminal.
 
@@ -81,3 +81,9 @@ Confirm the legal and display names, logo, director's note, WhatsApp recipient, 
 
 The 15 supplied equipment images are cropped WebP files in client/public/images. The photos.json manifest stores descriptive alt text, blur placeholders and the studio or site presentation choice. The catalogue references them by URL. The work scenarios remain illustrative. These images do not verify exact ratings, dealer status, ownership or project history. Confirm publication rights or replace with approved photography before public launch. Gas generators, transformers and GI chemical earthing retain illustrations.
 # rrrengineering
+
+### Deployment environment files
+
+Configure the frontend in Vercel and the API in Render. Match NEXT_PUBLIC_SITE_URL and CLIENT_URL to the assigned frontend origin with no trailing slash. Set NEXT_PUBLIC_API_URL to the assigned backend origin followed by /api/v1. Rebuild the frontend after editing public values.
+
+Set MONGODB_URI privately on Render before starting the service or seeding. Leave JWT_SECRET and PROXY_HOPS empty until needed. Notifications are disabled by default. Set the SMTP fields privately before enabling email. Optional public overrides include NEXT_PUBLIC_SECONDARY_PHONE, NEXT_PUBLIC_ALTERNATE_PHONE and NEXT_PUBLIC_CONTACT_EMAIL. Set the same values on Render when seeding the initial settings record. Keep private credentials out of examples and all NEXT_PUBLIC_ variables.

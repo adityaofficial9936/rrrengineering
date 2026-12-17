@@ -39,7 +39,7 @@ mongoose
   .connect(process.env.MONGODB_URI!)
   .then(() =>
     app.listen(
-      Number(process.env.PORT || 5000),
+      Number(process.env.PORT || 5051),
       process.env.HOST || "0.0.0.0",
       () => console.log("API ready"),
     ),
