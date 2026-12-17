@@ -1,0 +1,1000 @@
+{
+  "products": [
+    {
+      "name": "Mahindra Powerol 15 kVA Diesel Generator",
+      "slug": "mahindra-powerol-15-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Mahindra Powerol",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-powerol-exhaust-cladding.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 15,
+      "phase": "Single phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "15 kVA" },
+        { "label": "Phase", "value": "Single phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 0
+    },
+    {
+      "name": "Kirloskar 30 kVA Diesel Generator",
+      "slug": "kirloskar-30-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Kirloskar",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-kirloskar-white-01.webp",
+        "/images/dg-kirloskar-green-installed.webp",
+        "/images/dg-kirloskar-white-02.webp"
+      ],
+      "capacityKVA": 30,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "30 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 1
+    },
+    {
+      "name": "Kirloskar 62.5 kVA Diesel Generator",
+      "slug": "kirloskar-62-5-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Kirloskar",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-kirloskar-white-02.webp",
+        "/images/dg-kirloskar-white-01.webp",
+        "/images/dg-kirloskar-green-installed.webp"
+      ],
+      "capacityKVA": 62.5,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "62.5 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": true,
+      "seo": {},
+      "order": 2
+    },
+    {
+      "name": "Ashok Leyland 125 kVA Diesel Generator",
+      "slug": "ashok-leyland-125-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Ashok Leyland",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-leypower-ashok-leyland.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 125,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "125 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 3
+    },
+    {
+      "name": "KOEL 250 kVA Diesel Generator",
+      "slug": "koel-250-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "KOEL",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-kirloskar-green-installed.webp",
+        "/images/dg-kirloskar-white-02.webp"
+      ],
+      "capacityKVA": 250,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "250 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 4
+    },
+    {
+      "name": "Sterling 500 kVA Diesel Generator",
+      "slug": "sterling-500-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Sterling",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-sterling-exhaust-cladding.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 500,
+      "phase": "Three phase",
+      "type": "Open",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "500 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Open" }
+      ],
+      "features": ["Open frame", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 5
+    },
+    {
+      "name": "Cummins 750 kVA Diesel Generator",
+      "slug": "cummins-750-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Cummins",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-cummins-750-installed.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 750,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "750 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": true,
+      "seo": {},
+      "order": 6
+    },
+    {
+      "name": "Cummins 1010 kVA Diesel Generator",
+      "slug": "cummins-1010-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Cummins",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-cummins-750-installed.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 1010,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "1010 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 7
+    },
+    {
+      "name": "Cummins 30 kVA Gas Generator",
+      "slug": "cummins-30-kva-gas-generator",
+      "category": "Gas Generators",
+      "brand": "Cummins",
+      "shortDescription": "Plan standby power around an available gas supply.",
+      "description": "Plan standby power around an available gas supply. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/generator.svg", "/images/generator-detail.svg"],
+      "capacityKVA": 30,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Gas",
+      "specs": [
+        { "label": "Configuration", "value": "30 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": [
+        "Gas fuel connection",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 8
+    },
+    {
+      "name": "Cummins 125 kVA Gas Generator",
+      "slug": "cummins-125-kva-gas-generator",
+      "category": "Gas Generators",
+      "brand": "Cummins",
+      "shortDescription": "Plan standby power around an available gas supply.",
+      "description": "Plan standby power around an available gas supply. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/generator.svg", "/images/generator-detail.svg"],
+      "capacityKVA": 125,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Gas",
+      "specs": [
+        { "label": "Configuration", "value": "125 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": [
+        "Gas fuel connection",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 9
+    },
+    {
+      "name": "Cummins 250 kVA Gas Generator",
+      "slug": "cummins-250-kva-gas-generator",
+      "category": "Gas Generators",
+      "brand": "Cummins",
+      "shortDescription": "Plan standby power around an available gas supply.",
+      "description": "Plan standby power around an available gas supply. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/generator.svg", "/images/generator-detail.svg"],
+      "capacityKVA": 250,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Gas",
+      "specs": [
+        { "label": "Configuration", "value": "250 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": [
+        "Gas fuel connection",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 10
+    },
+    {
+      "name": "Single DG AMF Panel",
+      "slug": "single-dg-amf-panel",
+      "category": "AMF Panels",
+      "brand": "Custom",
+      "shortDescription": "Start the generator automatically when mains power fails.",
+      "description": "Start the generator automatically when mains power fails. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panels-amf-distribution-row.webp",
+        "/images/panel-control-wiring-interior.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Single DG" }],
+      "features": ["Mains monitoring", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": true,
+      "seo": {},
+      "order": 11
+    },
+    {
+      "name": "Dual DG AMF Panel",
+      "slug": "dual-dg-amf-panel",
+      "category": "AMF Panels",
+      "brand": "Custom",
+      "shortDescription": "Start the generator automatically when mains power fails.",
+      "description": "Start the generator automatically when mains power fails. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panel-control-wiring-interior.webp",
+        "/images/panels-amf-distribution-row.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Dual DG" }],
+      "features": ["Mains monitoring", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 12
+    },
+    {
+      "name": "Main LT Panel",
+      "slug": "main-lt-panel",
+      "category": "Distribution and Electrical Panels",
+      "brand": "Custom",
+      "shortDescription": "Route incoming power to protected outgoing circuits.",
+      "description": "Route incoming power to protected outgoing circuits. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panels-amf-distribution-row.webp",
+        "/images/panel-abb-breaker-internals.webp",
+        "/images/panel-control-wiring-interior.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Main LT" }],
+      "features": ["Feeder protection", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 13
+    },
+    {
+      "name": "Sub-distribution Panel",
+      "slug": "sub-distribution-panel",
+      "category": "Distribution and Electrical Panels",
+      "brand": "Custom",
+      "shortDescription": "Route incoming power to protected outgoing circuits.",
+      "description": "Route incoming power to protected outgoing circuits. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panel-control-wiring-interior.webp",
+        "/images/panel-abb-breaker-internals.webp",
+        "/images/panels-amf-distribution-row.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Sub-distribution" }],
+      "features": ["Feeder protection", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 14
+    },
+    {
+      "name": "ABB Two-source ATS",
+      "slug": "abb-two-source-ats",
+      "category": "ATS",
+      "brand": "ABB",
+      "shortDescription": "Transfer loads between mains and standby sources.",
+      "description": "Transfer loads between mains and standby sources. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panel-abb-breaker-internals.webp",
+        "/images/panel-control-wiring-interior.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Two-source" }],
+      "features": [
+        "Interlocked switching",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 15
+    },
+    {
+      "name": "ABB Bypass ATS",
+      "slug": "abb-bypass-ats",
+      "category": "ATS",
+      "brand": "ABB",
+      "shortDescription": "Transfer loads between mains and standby sources.",
+      "description": "Transfer loads between mains and standby sources. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/panel-abb-breaker-internals.webp",
+        "/images/panels-amf-distribution-row.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Bypass" }],
+      "features": [
+        "Interlocked switching",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 16
+    },
+    {
+      "name": "Servostar 15 kVA Servo Stabilizer",
+      "slug": "servostar-15-kva-servo-stabilizer",
+      "category": "Servo Stabilizers",
+      "brand": "Servostar",
+      "shortDescription": "Correct fluctuating input voltage for sensitive equipment.",
+      "description": "Correct fluctuating input voltage for sensitive equipment. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/servo-stabilizer-single-phase.webp",
+        "/images/servo-detail.svg"
+      ],
+      "capacityKVA": 15,
+      "phase": "Single phase",
+      "type": "",
+      "fuelType": "",
+      "specs": [
+        { "label": "Configuration", "value": "15 kVA" },
+        { "label": "Phase", "value": "Single phase" }
+      ],
+      "features": [
+        "Automatic voltage correction",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 17
+    },
+    {
+      "name": "Servostar 100 kVA Servo Stabilizer",
+      "slug": "servostar-100-kva-servo-stabilizer",
+      "category": "Servo Stabilizers",
+      "brand": "Servostar",
+      "shortDescription": "Correct fluctuating input voltage for sensitive equipment.",
+      "description": "Correct fluctuating input voltage for sensitive equipment. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/servo-stabilizer-three-phase-bank.webp",
+        "/images/servo-detail.svg"
+      ],
+      "capacityKVA": 100,
+      "phase": "Three phase",
+      "type": "",
+      "fuelType": "",
+      "specs": [
+        { "label": "Configuration", "value": "100 kVA" },
+        { "label": "Phase", "value": "Three phase" }
+      ],
+      "features": [
+        "Automatic voltage correction",
+        "Site-specific installation planning"
+      ],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": true,
+      "seo": {},
+      "order": 18
+    },
+    {
+      "name": "250 kVA Transformer",
+      "slug": "250-kva-transformer",
+      "category": "Transformers",
+      "brand": "Custom",
+      "shortDescription": "Match supply voltage to site distribution requirements.",
+      "description": "Match supply voltage to site distribution requirements. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/transformer.svg", "/images/transformer-detail.svg"],
+      "capacityKVA": 250,
+      "phase": "Three phase",
+      "type": "",
+      "fuelType": "",
+      "specs": [
+        { "label": "Configuration", "value": "250 kVA" },
+        { "label": "Phase", "value": "Three phase" }
+      ],
+      "features": ["Voltage conversion", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 19
+    },
+    {
+      "name": "500 kVA Transformer",
+      "slug": "500-kva-transformer",
+      "category": "Transformers",
+      "brand": "Custom",
+      "shortDescription": "Match supply voltage to site distribution requirements.",
+      "description": "Match supply voltage to site distribution requirements. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/transformer.svg", "/images/transformer-detail.svg"],
+      "capacityKVA": 500,
+      "phase": "Three phase",
+      "type": "",
+      "fuelType": "",
+      "specs": [
+        { "label": "Configuration", "value": "500 kVA" },
+        { "label": "Phase", "value": "Three phase" }
+      ],
+      "features": ["Voltage conversion", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": true,
+      "seo": {},
+      "order": 20
+    },
+    {
+      "name": "Compact RECD",
+      "slug": "compact-recd",
+      "category": "RECD",
+      "brand": "Custom",
+      "shortDescription": "Retrofit an existing exhaust system to reduce particulate emissions.",
+      "description": "Retrofit an existing exhaust system to reduce particulate emissions. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/recd-unit-closeup.webp",
+        "/images/recd-on-dg-canopy.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Compact" }],
+      "features": ["Exhaust filtration", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 21
+    },
+    {
+      "name": "High-flow RECD",
+      "slug": "high-flow-recd",
+      "category": "RECD",
+      "brand": "Custom",
+      "shortDescription": "Retrofit an existing exhaust system to reduce particulate emissions.",
+      "description": "Retrofit an existing exhaust system to reduce particulate emissions. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/recd-on-dg-canopy.webp",
+        "/images/recd-unit-closeup.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "High-flow" }],
+      "features": ["Exhaust filtration", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 22
+    },
+    {
+      "name": "Outdoor Acoustic Enclosure",
+      "slug": "outdoor-acoustic-enclosure",
+      "category": "Acoustic Enclosures",
+      "brand": "Custom",
+      "shortDescription": "Reduce generator noise while preserving airflow and service access.",
+      "description": "Reduce generator noise while preserving airflow and service access. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-kirloskar-green-installed.webp",
+        "/images/dg-cummins-750-installed.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Outdoor" }],
+      "features": ["Acoustic lining", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 23
+    },
+    {
+      "name": "Compact Acoustic Enclosure",
+      "slug": "compact-acoustic-enclosure",
+      "category": "Acoustic Enclosures",
+      "brand": "Custom",
+      "shortDescription": "Reduce generator noise while preserving airflow and service access.",
+      "description": "Reduce generator noise while preserving airflow and service access. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-kirloskar-white-01.webp",
+        "/images/dg-kirloskar-white-02.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Compact" }],
+      "features": ["Acoustic lining", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 24
+    },
+    {
+      "name": "Silencer Cladding",
+      "slug": "silencer-cladding",
+      "category": "DG Pipeline Cladding",
+      "brand": "Custom",
+      "shortDescription": "Insulate hot exhaust runs and protect exposed surfaces.",
+      "description": "Insulate hot exhaust runs and protect exposed surfaces. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-sterling-exhaust-cladding.webp",
+        "/images/dg-powerol-exhaust-cladding.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Silencer" }],
+      "features": ["Thermal insulation", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 25
+    },
+    {
+      "name": "Exhaust pipe Cladding",
+      "slug": "exhaust-pipe-cladding",
+      "category": "DG Pipeline Cladding",
+      "brand": "Custom",
+      "shortDescription": "Insulate hot exhaust runs and protect exposed surfaces.",
+      "description": "Insulate hot exhaust runs and protect exposed surfaces. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-powerol-exhaust-cladding.webp",
+        "/images/dg-sterling-exhaust-cladding.webp"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Exhaust pipe" }],
+      "features": ["Thermal insulation", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 26
+    },
+    {
+      "name": "Copper-bonded Earthing",
+      "slug": "copper-bonded-earthing",
+      "category": "Earthing",
+      "brand": "Custom",
+      "shortDescription": "Provide a path to ground for electrical fault current.",
+      "description": "Provide a path to ground for electrical fault current. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/earthing-copper-bonded-electrodes.webp",
+        "/images/earth-detail.svg"
+      ],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "Copper-bonded" }],
+      "features": ["Ground electrode", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 27
+    },
+    {
+      "name": "GI chemical Earthing",
+      "slug": "gi-chemical-earthing",
+      "category": "Earthing",
+      "brand": "Custom",
+      "shortDescription": "Provide a path to ground for electrical fault current.",
+      "description": "Provide a path to ground for electrical fault current. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": ["/images/earth.svg", "/images/earth-detail.svg"],
+      "capacityKVA": 0,
+      "phase": "",
+      "type": "",
+      "fuelType": "",
+      "specs": [{ "label": "Configuration", "value": "GI chemical" }],
+      "features": ["Ground electrode", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 28
+    }
+  ],
+  "categories": [
+    { "name": "Diesel Generators", "slug": "diesel-generators" },
+    { "name": "Gas Generators", "slug": "gas-generators" },
+    { "name": "AMF Panels", "slug": "amf-panels" },
+    {
+      "name": "Distribution and Electrical Panels",
+      "slug": "distribution-and-electrical-panels"
+    },
+    { "name": "ATS", "slug": "ats" },
+    { "name": "Servo Stabilizers", "slug": "servo-stabilizers" },
+    { "name": "Transformers", "slug": "transformers" },
+    { "name": "RECD", "slug": "recd" },
+    { "name": "Acoustic Enclosures", "slug": "acoustic-enclosures" },
+    { "name": "DG Pipeline Cladding", "slug": "dg-pipeline-cladding" },
+    { "name": "Earthing", "slug": "earthing" }
+  ],
+  "services": [
+    {
+      "name": "Transportation",
+      "slug": "transportation",
+      "description": "Plan access, crane and rigging needs for safe loading, transit and unloading of generators, panels and transformers.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "Installation and commissioning",
+      "slug": "installation-and-commissioning",
+      "description": "Review foundations, align equipment, connect cabling, exhaust and earthing, then verify operation under load.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "AMC and preventive maintenance",
+      "slug": "amc-and-preventive-maintenance",
+      "description": "Schedule inspections, fluid changes and battery checks around operating hours and planned shutdowns.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "Breakdown and emergency repair",
+      "slug": "breakdown-and-emergency-repair",
+      "description": "Diagnose starting faults, trips and unstable output. Call with the controller alarm and model for dispatch availability.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "Spares and consumables",
+      "slug": "spares-and-consumables",
+      "description": "Match filters, oils, batteries and replacement parts to the engine and service interval.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "Load testing and energy audits",
+      "slug": "load-testing-and-energy-audits",
+      "description": "Review peak demand and starting loads, test output and identify opportunities to reduce energy use.",
+      "category": "Transformers"
+    },
+    {
+      "name": "RECD and CPCB IV+ consultation",
+      "slug": "recd-and-cpcb-iv-consultation",
+      "description": "Check engine details and applicable documentation for new sets or a compatible emissions retrofit.",
+      "category": "RECD"
+    },
+    {
+      "name": "Panel fabrication and electrical work",
+      "slug": "panel-fabrication-and-electrical-work",
+      "description": "Plan panel layouts, cable runs, termination and testing for new or existing installations.",
+      "category": "Distribution and Electrical Panels"
+    },
+    {
+      "name": "Room acoustic treatment",
+      "slug": "room-acoustic-treatment",
+      "description": "Assess louvers, doors and reflective surfaces to reduce noise while keeping ventilation clear.",
+      "category": "Acoustic Enclosures"
+    },
+    {
+      "name": "DG pipeline cladding",
+      "slug": "dg-pipeline-cladding",
+      "description": "Measure the exhaust route and fit insulation and protective cladding around pipes and silencers.",
+      "category": "DG Pipeline Cladding"
+    },
+    {
+      "name": "Chemical earthing",
+      "slug": "chemical-earthing",
+      "description": "Review soil conditions and select copper-bonded or GI electrodes, then check earth resistance.",
+      "category": "Earthing"
+    },
+    {
+      "name": "Generator rental",
+      "slug": "generator-rental",
+      "description": "Subject to owner confirmation. Share the required dates, location and capacity to check availability.",
+      "category": "Diesel Generators"
+    },
+    {
+      "name": "Generator buy-back and exchange",
+      "slug": "generator-buy-back-and-exchange",
+      "description": "Subject to owner confirmation. Provide model, running hours and condition for an initial review.",
+      "category": "Diesel Generators"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Factory standby supply",
+      "slug": "factory-standby-supply",
+      "category": "Diesel Generators",
+      "before": "Production stops during outages.",
+      "after": "Keep critical circuits running through grid outages.",
+      "images": [
+        "/images/dg-cummins-750-installed.webp",
+        "/images/dg-kirloskar-green-installed.webp"
+      ]
+    },
+    {
+      "name": "Hospital changeover",
+      "slug": "hospital-changeover",
+      "category": "AMF Panels",
+      "before": "Manual restarts delay backup power.",
+      "after": "Start the generator automatically when mains power fails.",
+      "images": [
+        "/images/panels-amf-distribution-row.webp",
+        "/images/panel-control-wiring-interior.webp",
+        "/images/panel-abb-breaker-internals.webp"
+      ]
+    },
+    {
+      "name": "Office voltage correction",
+      "slug": "office-voltage-correction",
+      "category": "Servo Stabilizers",
+      "before": "Voltage dips disrupt equipment.",
+      "after": "Correct fluctuating input voltage for sensitive equipment.",
+      "images": [
+        "/images/servo-stabilizer-three-phase-bank.webp",
+        "/images/servo-stabilizer-single-phase.webp"
+      ]
+    },
+    {
+      "name": "Plant expansion",
+      "slug": "plant-expansion",
+      "category": "Transformers",
+      "before": "New equipment needs a different supply voltage.",
+      "after": "Match supply voltage to site distribution requirements.",
+      "images": ["/images/transformer.svg", "/images/transformer-detail.svg"]
+    },
+    {
+      "name": "Exhaust retrofit",
+      "slug": "exhaust-retrofit",
+      "category": "DG Pipeline Cladding",
+      "before": "Hot pipes run beside a walkway.",
+      "after": "Insulate hot exhaust runs and protect exposed surfaces.",
+      "images": [
+        "/images/dg-powerol-exhaust-cladding.webp",
+        "/images/dg-sterling-exhaust-cladding.webp"
+      ]
+    },
+    {
+      "name": "Building protection",
+      "slug": "building-protection",
+      "category": "Earthing",
+      "before": "A new panel needs an earth connection.",
+      "after": "Provide a path to ground for electrical fault current.",
+      "images": [
+        "/images/earthing-copper-bonded-electrodes.webp",
+        "/images/earth-detail.svg"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Facility manager",
+      "slug": "facility-manager",
+      "quote": "The team planned the generator delivery around our shift change."
+    },
+    {
+      "name": "Site engineer",
+      "slug": "site-engineer",
+      "quote": "We walked through the changeover test together before handover."
+    },
+    {
+      "name": "Society manager",
+      "slug": "society-manager",
+      "quote": "The maintenance schedule made it easier to plan our shutdowns."
+    }
+  ]
+}

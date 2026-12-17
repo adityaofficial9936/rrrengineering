@@ -1,0 +1,77 @@
+{
+  "/images/dg-leypower-ashok-leyland.webp": {
+    "alt": "Ashok Leyland Leypower generator canopy and control window",
+    "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQAgCdASoQAAgAAUAmJagCdEYAZYAPPfFoP7/U6BLAAP75CfkxZK9gX0pc938seMnayDrYBNyVWF0qqBEqP0VJSjU/76JRMLQQ17HuAFinCCM1zc8hyWTtsFMc8zVvPSPdEWLMAnXvX1KoZnAjP6LENQxTnB9P9DAXxLLYiwAAAA==",
+    "studio": true
+  },
+  "/images/panel-control-wiring-interior.webp": {
+    "alt": "Control cabinet with relays and yellow door wiring",
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwAgCdASoQAA8AAUAmJQBdgMWl4I2lbgS8KBAAAP5PkwuGz8r6RmavEWPkPDyr0zvvfGjRncEby1imHV5h7WCTK5U6/xU9hjWH3SfOGNiHKco4tyBRUiFSSMa/RnKrDrqUQTsJz+TpCE8b17Zig5dX2LJvX7yxLK8IHWIb+DSvkMA5GUohhNbDDvR3SErPyfZowx0AAAA=",
+    "studio": false
+  },
+  "/images/recd-on-dg-canopy.webp": {
+    "alt": "Twin exhaust treatment chambers mounted on a green generator canopy",
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoQAAYAAUAmJZwCdH8AgpDGV2U+fOcAAP7617QXRVk8/A//gHwoB91G34lTgdtNEuPLSzVpNx/fnf8PDAdI+1rFk23CPwjhgo0FJov9lLWKYxnb9KZUJ9DmZ4fyAAAA",
+    "studio": false
+  },
+  "/images/recd-unit-closeup.webp": {
+    "alt": "Cylindrical exhaust treatment unit on a generator",
+    "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwAgCdASoQAAsAAUAmJaACdAYrdgd9cfQ4gAD98CaRlE+T69QtkEFXU8CenSu1VdVHsmnaHChIca0aoh+r8L/rKjNRDHMOQ96cXJNq6t9P/vCQ8Hd76236Gk/b5EfJ3Wrjz+XcGs2cnY7gH6sHLfIgW/E6o/37hltc5duMdQd+wX+M20B3Im+MIshOXv2EIn7zgD/W5/X2tjE4AAA=",
+    "studio": false
+  },
+  "/images/servo-stabilizer-three-phase-bank.webp": {
+    "alt": "Bank of floor-standing voltage stabilizers with analogue meters",
+    "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQAgCdASoQAA4AAUAmJYwCdH8GJ/i1kaQ+/jAncADN7P4ovsNQAh53Tcx2g7Qd7UJ2YXBB7mLpwHdxfsm1xTALSqXLJ5T9wQKGwwYlDILajCMg8Kpvo2wdYntcPV3q9G7XSt/YvpS76q9c24pXIS97yHgWtHd+IMO8KPf2J+lOHjU20/SRUx/e0pBh7keFZuCrHy9CtKxf7+1hY8AAAA==",
+    "studio": false
+  },
+  "/images/panels-amf-distribution-row.webp": {
+    "alt": "Row of electrical control cabinets with indicator lamps",
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAoAAUAmJZwCdAEUqpFUZf+AAP7rw40ky/pUKmnxP9Aqjx8mXgVcqD8h17ME8v7uGF0wVfQWxnAPG8dqQ6cJWz07uai4AthopyRj2dXGyT92kpbYLkXw9wF53Nb7IQAAAA==",
+    "studio": false
+  },
+  "/images/panel-abb-breaker-internals.webp": {
+    "alt": "ABB breaker and cable connections inside an electrical panel",
+    "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAABwBACdASoQABIAPm0qkUWkIqGYBABABsSygE6ZQBRqvHYi83vzn5PRZIDDgAD+6GmmLlq/3zKCqTwjnZn4VKn1frm7re4cYQP3HoFuhY/Xh8hL77F+xc1HzazsN6mknVf2Du3TTcM+OkzoAlCyEwdfqT95qP1BCSH/qe2teMdWyYYNibxnlQbdzXvCal0K+LN/CBTdAJ86EI1iQpXRmRSX7no31zX/3JFLp5+qYJG+QOX/TTQ44y81gS9lc5xv4YsS1/QzkzqxFt1doAA=",
+    "studio": false
+  },
+  "/images/earthing-copper-bonded-electrodes.webp": {
+    "alt": "Copper-bonded earthing electrodes with drilled terminals",
+    "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBACdASoQABEAPm0qkUWkIqGYBABABsSzAE6ZQjuK//G8C33GF7KWc8osu9ziCAAA/slmrdTLookgkmJaWbyg41LFGnVEEWUHTvCqOddyaed3KBPw9CkmgOqfXuHYOuwk5Pq/8vVKuOshvSFW/KF64DWUWI6bkUD9ZKG2Zpv6fnK9knupJSjvJPcNrRiv6FCOFo/f3rCCruGf5I4SIPqV2BvEmseUz0OzgvXf6uIvZ+d7jYAAAA==",
+    "studio": false
+  },
+  "/images/dg-cummins-750-installed.webp": {
+    "alt": "Green Cummins generator with overhead exhaust ducting",
+    "blur": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAADwBACdASoQABoAPm0qkkWkIqGYBABABsS2AF2ZQKszHK3OxBHVhLL0caf9NyaBUwAA/th9s4DzvfBBY/uL4u9SFrILfgDDlLPLigxXE5u0RRXBJuDO8WttmiOBIUcPeqJiovSNX0J0WyXh4BS8adtQyZwvfXL/9FvnsWLRh5defpLlHLdHCKpSfN/UbbcngnEvrNcmic/8fotBYOQRtinP1VT3SO5hWe51zctt0QfzEVqBT29r6KSVKEObrz2IXwbBl+7ppkGoqx0M1nRYnldx1GeqxFEe5C5/MfKXigGh/58+HUg/2v+Kf+gFFf/E7P+2E5+z7Mf8X/B9X/xeAH6zRUVbuAAA",
+    "studio": false
+  },
+  "/images/servo-stabilizer-single-phase.webp": {
+    "alt": "Servostar voltage stabilizer with a digital display and rotary switch",
+    "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQAwCdASoQAA4AAUAmJbACdDiAN5GrABsmYs/Rx7D0aygA/th/m/zf5R5Pxp16jpNPa8d/4k39gPVa49ccy5HEd41OOHe3TDcPILYKN3tuGaS4m6jEbQb3+BZZ1GdbOiP6xlw2P/3CZJf4cve5v1p7/dISHYC7ut0zvTEl+9Ywg7LD3Q1IqBpt0x6/JHYDh6QPueDf+/1sg7ZBq618vXP1N0CweXpDzxMrUbfnHQVv+829KO5r1HOcEQ/CAAAA",
+    "studio": true
+  },
+  "/images/dg-powerol-exhaust-cladding.webp": {
+    "alt": "Insulated silencer and vertical exhaust above a Powerol generator",
+    "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAQBQCdASoQABIAPm0skkWkIqGYBABABsS0AE6ZQjgbwAegGC43Eah9WKdgz10YJrQAAP4hj+g6V5mRtkmMqieiHixf621ky/9O/xneJ/qHL6rw0QRK3gT8T4nwxP5Cvf7LApgmYkAuj/G/w+jdXWQZs6cj2v+TYh0vZSkWvrS7+PNNxMhR3XfHKK/2mMYx/HfU7HjpgP/h9hyX+rbZJf5LyaEnMY9Ha1OvuaxEJ/AtbSzu6Wep7sRHD2OxAkxr4EI+ik6TvUsahhJ2d8YAAA==",
+    "studio": false
+  },
+  "/images/dg-sterling-exhaust-cladding.webp": {
+    "alt": "Sterling generator with a metal-clad exhaust silencer",
+    "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQAwCdASoQABoAPm0qkUWkIqGYBABABsSgCdABs1Z9I4nIPRgAAP7L6xf79V6q9/9qqQoMuSC7fJJYonTWqcKxcn8WJC9q84zsCcqy3kKf6BsUKXO00+tDIW73ByZqoZv9dzUJvM86XQGlez+SQ9o/Q3+vX//kafxjjNP/C7qSzW2efj6NlGpX/VOv51Szzm+kHTwr+Cu3o+R+rV+9LmmuIiEujqZs7lAgbr9kTuTn7pA8FfSAAA==",
+    "studio": false
+  },
+  "/images/dg-kirloskar-white-01.webp": {
+    "alt": "White Kirloskar generator with vented access doors",
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAQCdASoQAA0AAUAmJaQAAucTeubxgAD+/mfW83M14vXi87XHHUrZj3x8RGJesUsoglVGGSljkX16Y1WztWpvGm8V/vHRWauxmybaDWd77rjV3WfbGfQXr+6ioFroE0HOznJpUH8yd02iAAA=",
+    "studio": true
+  },
+  "/images/dg-kirloskar-green-installed.webp": {
+    "alt": "Green Kirloskar generator installed under a canopy",
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwAgCdASoQAAoAAUAmJbACdDBVSIlLy5hA43icAP7wG/+Dub/yEcbE6XH+f2G3nt+XLgkT483GbxlVUcCeim9p43sNarVygAAwdngh1xbwuB692QZw7bMduXeK+DnW2SQE9M18fOP/i+X+JzktZ7XJ0+xz+K6kqrMNWzWn/I2p30KmnYM2Uqwt9T5VOAAA",
+    "studio": false
+  },
+  "/images/dg-kirloskar-white-02.webp": {
+    "alt": "White Kirloskar generator with dark radiator grille",
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwAgCdASoQAA0AAUAmJaQAD4lwb/gjTIzTAAD+/oTnj4LTWAdUqwzPpfo1w/sLyGL+3aNUzpQJSPbLD0HolV1Zc9fHf8OUcOfv4qwelJQ/pp5uv/vww6OxnTvgI5Uch8WiRG5+Hb/6xDTv30i3+LJJFbGeM4+4WFzhbIAA",
+    "studio": true
+  }
+}
