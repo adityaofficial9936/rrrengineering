@@ -2,8 +2,13 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
-import { Grid2X2, List, ArrowUpRight, Search } from "lucide-react";
+import {
+  Grid2X2,
+  List,
+  ArrowUpRight,
+  Search,
+  SlidersHorizontal,
+} from "lucide-react";
 import { Product } from "@/lib/api";
 import dynamic from "next/dynamic";
 import { ProductActions } from "./contact";
@@ -65,19 +70,21 @@ export function Card({ p, q = "" }: { p: Product; q?: string }) {
     </article>
   );
 }
-export function Catalog({ items }: { items: Product[] }) {
-  const params = useSearchParams(),
-    category = params.get("category") || "";
-  const [filters, set] = useState<Record<string, string>>({ category }),
+export function Catalog({
+  items,
+  category,
+  brand = "",
+}: {
+  items: Product[];
+  category: string;
+  brand?: string;
+}) {
+  const [expanded, expand] = useState(false);
+  const [filters, set] = useState<Record<string, string>>({ category, brand }),
     [search, type] = useState(""),
     [q, query] = useState(""),
     [limit, more] = useState(9),
     [list, toggle] = useState(false);
-  useEffect(() => {
-    set({ category });
-    type("");
-    more(9);
-  }, [category]);
   useEffect(() => {
     const t = setTimeout(() => {
       query(search.trim());
@@ -86,7 +93,15 @@ export function Catalog({ items }: { items: Product[] }) {
     return () => clearTimeout(t);
   }, [search]);
   function update(k: string, v: string) {
-    set({ ...filters, [k]: v });
+    set({
+      ...filters,
+      ...(k === "category" &&
+      v &&
+      !items.some((p) => p.category === v && p.brand === filters.brand)
+        ? { brand: "" }
+        : {}),
+      [k]: v,
+    });
     more(9);
   }
   const keys = ["category", "brand", "phase", "type"] as const;
@@ -105,10 +120,68 @@ export function Catalog({ items }: { items: Product[] }) {
             Date.parse(a.createdAt || "1970") || b.order - a.order
         : a.order - b.order,
     );
+  const active = ["brand", "phase", "type", "min", "max"].filter(
+    (k) => filters[k],
+  ).length;
+  function clear() {
+    set({});
+    type("");
+    query("");
+    more(9);
+  }
+  function dropdown(k: (typeof keys)[number]) {
+    return (
+      <select
+        aria-label={k}
+        key={k}
+        value={filters[k] || ""}
+        onChange={(e) => update(k, e.target.value)}
+      >
+        <option value="">Any {k}</option>
+        {Array.from(
+          new Set(
+            items
+              .filter(
+                (p) =>
+                  k !== "brand" ||
+                  !filters.category ||
+                  p.category === filters.category,
+              )
+              .map((p) => p[k])
+              .filter(Boolean),
+          ),
+        ).map((s) => (
+          <option key={s}>{s}</option>
+        ))}
+      </select>
+    );
+  }
   return (
     <>
-      <div className="filters">
-        <label className="relative sm:col-span-2">
+      <div className="catalogueHeading">
+        <h1>Products</h1>
+        <span role="status" aria-label="Matching products">
+          {filtered.length}
+        </span>
+        <div className="viewOptions">
+          <button
+            aria-label="Grid"
+            aria-pressed={!list}
+            onClick={() => toggle(false)}
+          >
+            <Grid2X2 />
+          </button>
+          <button
+            aria-label="List"
+            aria-pressed={list}
+            onClick={() => toggle(true)}
+          >
+            <List />
+          </button>
+        </div>
+      </div>
+      <div className="catalogueTools">
+        <label className="relative min-w-0">
           <Search className="absolute left-3 top-3" size={19} />
           <input
             aria-label="Search products"
@@ -118,33 +191,8 @@ export function Catalog({ items }: { items: Product[] }) {
             onChange={(e) => type(e.target.value)}
           />
         </label>
-        {keys.map((k) => (
-          <select
-            aria-label={k}
-            key={k}
-            value={filters[k] || ""}
-            onChange={(e) => update(k, e.target.value)}
-          >
-            <option value="">Any {k}</option>
-            {Array.from(new Set(items.map((p) => p[k]).filter(Boolean))).map(
-              (s) => (
-                <option key={s}>{s}</option>
-              ),
-            )}
-          </select>
-        ))}
-        {["min", "max"].map((k) => (
-          <input
-            key={k}
-            type="number"
-            min="0"
-            step=".1"
-            aria-label={k + " kVA"}
-            placeholder={k + " kVA"}
-            value={filters[k] || ""}
-            onChange={(e) => update(k, e.target.value)}
-          />
-        ))}
+
+        {dropdown("category")}
         <select
           aria-label="Sort"
           value={filters.sort || "Popularity"}
@@ -153,34 +201,48 @@ export function Catalog({ items }: { items: Product[] }) {
           <option>Popularity</option>
           <option>Newest</option>
         </select>
+
         <button
-          onClick={() => {
-            set({});
-            type("");
-          }}
+          className="filterToggle"
+          aria-controls="extraFilters"
+          aria-expanded={expanded}
+          onClick={() => expand(!expanded)}
         >
-          Clear filters
+          <SlidersHorizontal size={17} /> Filters
+          {active > 0 && " (" + active + ")"}
         </button>
       </div>
-      <div className="flex gap-4 items-center">
-        <b className="mr-auto" role="status">
-          {filtered.length} products
-        </b>
-        <button
-          aria-label="Grid"
-          aria-pressed={!list}
-          onClick={() => toggle(false)}
-        >
-          <Grid2X2 />
-        </button>
-        <button
-          aria-label="List"
-          aria-pressed={list}
-          onClick={() => toggle(true)}
-        >
-          <List />
-        </button>
+      <div id="extraFilters" hidden={!expanded}>
+        <div className="filters">
+          {keys.slice(1).map(dropdown)}
+          {["min", "max"].map((k) => (
+            <input
+              key={k}
+              type="number"
+              min="0"
+              step=".1"
+              aria-label={k + " kVA"}
+              placeholder={k + " kVA"}
+              value={filters[k] || ""}
+              onChange={(e) => update(k, e.target.value)}
+            />
+          ))}
+        </div>
       </div>
+      {(search ||
+        filters.category ||
+        active > 0 ||
+        filters.sort === "Newest") && (
+        <button className="link" onClick={clear}>
+          {filters.brand && !expanded ? filters.brand + " · " : ""}Clear filters
+        </button>
+      )}
+      {!filtered.length && (
+        <p className="mt-6">
+          No products match your search. Try another category or clear the
+          filters.
+        </p>
+      )}
       <div className={list ? "cards list" : "cards"}>
         {filtered.slice(0, limit).map((p) => (
           <Card key={p.slug} p={p} q={q} />

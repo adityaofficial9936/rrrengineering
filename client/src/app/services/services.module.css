@@ -1,0 +1,292 @@
+.hero {
+  position: relative;
+  background: linear-gradient(112deg, #f8fbfe, #eaf4f7);
+  overflow: hidden;
+}
+.heroPhoto {
+  position: absolute;
+  inset: 0 0 0 46%;
+  mask-image: linear-gradient(90deg, transparent, #000 26%);
+}
+.hero img,
+.photo img,
+.visitPhoto img {
+  object-fit: cover;
+}
+.heroPhoto img {
+  object-position: 58% 36%;
+}
+.copy {
+  width: 52%;
+  padding: clamp(36px, 3.7vw, 66px) 0;
+  position: relative;
+  z-index: 1;
+}
+.copy h1 {
+  font-size: clamp(42px, 4.25vw, 64px);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+.copy p {
+  font-size: clamp(16px, 1.2vw, 18px);
+  line-height: 1.65;
+  max-width: 510px;
+  margin: 18px 9% 24px 0;
+}
+.call,
+.heading a,
+.content span,
+.visit li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 600;
+  font-size: 15px;
+}
+.call {
+  min-height: 46px;
+  padding: 0 10px;
+}
+.directory {
+  padding: 40px 0 60px;
+}
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.heading a,
+.content span,
+.support svg,
+.visit li svg,
+.process b {
+  color: var(--teal);
+}
+.heading a:hover {
+  text-decoration: underline;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.tile,
+.content {
+  display: flex;
+  flex-direction: column;
+}
+.photo {
+  position: relative;
+  aspect-ratio: 2.35;
+  overflow: hidden;
+  background: var(--soft);
+}
+.photo img {
+  transition: transform 0.4s ease;
+}
+.photo span {
+  position: absolute;
+  bottom: 14px;
+  left: 18px;
+  border-radius: 10px;
+  background: var(--amber);
+  color: var(--navy);
+  padding: 11px;
+}
+.content {
+  padding: 22px;
+  flex: 1;
+}
+.directory h3,
+.process h3 {
+  font-size: clamp(19px, 1.5vw, 22px);
+  margin: 0 0 9px;
+}
+.directory p,
+.process p {
+  font-size: 15px;
+  line-height: 1.65;
+}
+.content span {
+  margin-top: auto;
+  padding-top: 18px;
+}
+.tile:hover .content span {
+  gap: 14px;
+}
+.additional {
+  font-size: 28px;
+  margin: 46px 0 18px;
+}
+.support {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 50px;
+}
+.support a {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 22px 0;
+  border-top: 1px solid var(--edge);
+}
+.support svg,
+.visit svg {
+  flex: none;
+}
+.support h3 {
+  font-size: 19px;
+}
+.process,
+.visit {
+  padding-block: 56px;
+  scroll-margin-top: 85px;
+}
+.process ol {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 30px;
+  gap: 26px;
+}
+.process li {
+  border-top: 2px solid #cddfe4;
+  padding-top: 18px;
+}
+.process b {
+  display: block;
+  margin-bottom: 10px;
+}
+.process h3 {
+  font-size: 20px;
+}
+.visit {
+  display: grid;
+  grid-template-columns: 40% 1fr;
+  gap: 6%;
+  align-items: center;
+}
+.visitPhoto {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 100%;
+  min-height: 300px;
+}
+.visit ul {
+  margin: 22px 0;
+  display: grid;
+  gap: 12px;
+}
+.visit li {
+  font-weight: 400;
+  align-items: flex-start;
+}
+.visit li svg {
+  width: 19px;
+}
+.visit a {
+  width: fit-content;
+}
+@media (max-width: 1023px) {
+  .grid,
+  .process ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .copy {
+    width: 56%;
+  }
+  .heroPhoto {
+    left: 48%;
+  }
+  .copy h1 {
+    font-size: 4.85vw;
+  }
+  .copy :global(.btn) {
+    padding-inline: 14px;
+    height: 48px;
+    font-size: 14px;
+  }
+  .call {
+    padding: 0;
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .heroPhoto {
+    position: relative;
+    inset: auto;
+    aspect-ratio: 2.35;
+    mask-image: none;
+  }
+  .heroPhoto img {
+    object-position: center 30%;
+  }
+  .copy {
+    width: 100%;
+    padding: 26px 0;
+  }
+  .copy h1 {
+    font-size: clamp(32px, 8.9vw, 46px);
+  }
+  .copy p {
+    margin: 14px 0 18px;
+    font-size: 15px;
+  }
+  .copy :global(.actions) {
+    gap: 12px;
+  }
+  .copy :global(.btn),
+  .call {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .copy :global(.btn) {
+    padding-inline: 11px;
+  }
+  .directory,
+  .process,
+  .visit {
+    padding-block: 30px;
+  }
+  .heading {
+    margin-bottom: 18px;
+  }
+  .heading a {
+    font-size: 13px;
+  }
+  .support,
+  .visit {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .visitPhoto {
+    min-height: 0;
+    height: auto;
+    width: 100%;
+    aspect-ratio: 2.25;
+    margin-bottom: 24px;
+  }
+  .additional {
+    margin-top: 32px;
+  }
+}
+@media (max-width: 640px) {
+  .grid,
+  .process ol {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .process li {
+    padding-left: 38px;
+    position: relative;
+  }
+  .process b {
+    position: absolute;
+    left: 0;
+  }
+  .content {
+    padding: 18px;
+  }
+}

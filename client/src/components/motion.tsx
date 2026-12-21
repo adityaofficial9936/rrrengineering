@@ -12,11 +12,12 @@ import {
   Building2,
   ArrowUpRight,
   Zap,
-  ShieldCheck,
+  PanelsTopLeft,
   Settings,
 } from "lucide-react";
 import Link from "next/link";
 import { wa } from "@/lib/whatsapp";
+import { range, ratings, sales } from "@/config/business";
 import { Whats } from "./contact";
 export function Reveal({ children }: { children: ReactNode }) {
   const reduced = useReducedMotion();
@@ -40,13 +41,14 @@ export function Count({ n }: { n: number }) {
       const c = animate(n * 0.65, n, {
         duration: 0.9,
         onUpdate: (v) => {
-          if (ref.current) ref.current.textContent = String(Math.round(v));
+          if (ref.current)
+            ref.current.textContent = Math.round(v).toLocaleString("en-IN");
         },
       });
       return () => c.stop();
     }
   }, [visible, n, reduced]);
-  return <span ref={ref}>{n}</span>;
+  return <span ref={ref}>{n.toLocaleString("en-IN")}</span>;
 }
 export function Carousel({
   children,
@@ -116,8 +118,9 @@ export function Hero({ generator }: { generator: string }) {
             <span>.</span>
           </h1>
           <p>
-            From 5 to 1010 kVA generators to electrical panels and transformers.
-            We supply, install and service your entire power system.
+            We supply, install and service <strong>{range} generators</strong>,
+            electrical panels and transformers for industrial and commercial
+            sites.
           </p>
           <div className="actions">
             <a className="btn" href={wa()}>
@@ -130,14 +133,25 @@ export function Hero({ generator }: { generator: string }) {
               <ArrowRight size={17} />
             </Link>
           </div>
-          <div className="trust">
-            <span>
-              <Zap />5 – <Count n={1010} /> kVA
-            </span>
-            <span>
-              <ShieldCheck />
-              Supply, Install & Service
-            </span>
+          <div className="salesFigures">
+            <div>
+              <Zap aria-hidden />
+              <div>
+                <strong>
+                  <Count n={sales.generators} />+
+                </strong>
+                Generators sold
+              </div>
+            </div>
+            <div>
+              <PanelsTopLeft aria-hidden />
+              <div>
+                <strong>
+                  <Count n={sales.panels} />+
+                </strong>
+                Panels sold
+              </div>
+            </div>
           </div>
         </div>
         <div
@@ -243,6 +257,14 @@ export function Sizer() {
             " kVA"}
       </b>
       <p className="my-4">
+        {load > 0 &&
+          (Math.ceil(load * 1.25) < ratings.min ||
+            Math.ceil(load * 1.5) > ratings.max) && (
+            <>
+              Our generator range is {range}. Ask our team to review this
+              load.{" "}
+            </>
+          )}
         Estimate assumes a 0.8 power factor and up to 20% spare capacity. Motor
         starting loads can change the result. Final sizing requires a site
         survey.

@@ -1,3 +1,8 @@
+import {
+  generatorBrands,
+  generatorCategories,
+  ratings,
+} from "../../../../client/src/config/business";
 import { Router, Response, RequestHandler } from "express";
 import rateLimit from "express-rate-limit";
 import { z } from "zod";
@@ -8,6 +13,16 @@ const router = Router(),
   env = process.env;
 const active = { isActive: true },
   projection = "-createdBy -updatedBy -__v";
+const availableProducts = {
+  ...active,
+  $or: [
+    { category: { $nin: generatorCategories } },
+    {
+      brand: { $in: generatorBrands },
+      capacityKVA: { $gte: ratings.min, $lte: ratings.max },
+    },
+  ],
+};
 const ok = (res: Response, data: unknown, meta?: unknown) =>
   res.json({ success: true, data, message: "OK", meta });
 const wrap =
@@ -36,7 +51,7 @@ router.get(
     const { q, minKva, maxKva, page, limit, sort, ...fields } = query.parse(
       req.query,
     );
-    const filter: Record<string, unknown> = { ...active, ...fields };
+    const filter: Record<string, unknown> = { ...availableProducts, ...fields };
     if (q)
       filter.name = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i");
     if (minKva !== undefined || maxKva !== undefined)
@@ -65,7 +80,12 @@ for (const key of [
   router.get(
     "/" + key,
     wrap(async (_, res) => {
-      const rows = await catalog[key].find(active, projection).sort("order");
+      const rows = await catalog[key]
+        .find(
+          key === "testimonials" ? { ...active, approved: true } : active,
+          projection,
+        )
+        .sort("order");
       ok(res, key === "settings" ? (rows[0] ?? null) : rows);
     }),
   );
@@ -74,7 +94,13 @@ for (const key of ["products", "services"] as const)
     "/" + key + "/:slug",
     wrap(async (req, res, next) => {
       const item = await catalog[key]
-        .findOne({ ...active, slug: req.params.slug }, projection)
+        .findOne(
+          {
+            ...(key === "products" ? availableProducts : active),
+            slug: req.params.slug,
+          },
+          projection,
+        )
         .lean();
       if (!item) return next();
       ok(
@@ -86,7 +112,7 @@ for (const key of ["products", "services"] as const)
               related: await catalog.products
                 .find(
                   {
-                    ...active,
+                    ...availableProducts,
                     category: Reflect.get(item, "category"),
                     _id: { $ne: item._id },
                   },

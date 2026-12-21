@@ -1,15 +1,15 @@
 {
   "products": [
     {
-      "name": "Mahindra Powerol 15 kVA Diesel Generator",
-      "slug": "mahindra-powerol-15-kva-diesel-generator",
+      "name": "Kirloskar 15 kVA Diesel Generator",
+      "slug": "kirloskar-15-kva-diesel-generator",
       "category": "Diesel Generators",
-      "brand": "Mahindra Powerol",
+      "brand": "Kirloskar",
       "shortDescription": "Keep critical circuits running through grid outages.",
       "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
       "images": [
-        "/images/dg-powerol-exhaust-cladding.webp",
-        "/images/generator-detail.svg"
+        "/images/dg-kirloskar-white-02.webp",
+        "/images/dg-kirloskar-green-installed.webp"
       ],
       "capacityKVA": 15,
       "phase": "Single phase",
@@ -123,10 +123,10 @@
       "order": 3
     },
     {
-      "name": "KOEL 250 kVA Diesel Generator",
-      "slug": "koel-250-kva-diesel-generator",
+      "name": "Kirloskar 250 kVA Diesel Generator",
+      "slug": "kirloskar-250-kva-diesel-generator",
       "category": "Diesel Generators",
-      "brand": "KOEL",
+      "brand": "Kirloskar",
       "shortDescription": "Keep critical circuits running through grid outages.",
       "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
       "images": [
@@ -153,16 +153,13 @@
       "order": 4
     },
     {
-      "name": "Sterling 500 kVA Diesel Generator",
-      "slug": "sterling-500-kva-diesel-generator",
+      "name": "Crompton Greaves 500 kVA Diesel Generator",
+      "slug": "crompton-greaves-500-kva-diesel-generator",
       "category": "Diesel Generators",
-      "brand": "Sterling",
+      "brand": "Crompton Greaves",
       "shortDescription": "Keep critical circuits running through grid outages.",
       "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
-      "images": [
-        "/images/dg-sterling-exhaust-cladding.webp",
-        "/images/generator-detail.svg"
-      ],
+      "images": ["/images/generator.svg", "/images/generator-detail.svg"],
       "capacityKVA": 500,
       "phase": "Three phase",
       "type": "Open",
@@ -241,6 +238,36 @@
       "isFeatured": false,
       "seo": {},
       "order": 7
+    },
+    {
+      "name": "Cummins 1500 kVA Diesel Generator",
+      "slug": "cummins-1500-kva-diesel-generator",
+      "category": "Diesel Generators",
+      "brand": "Cummins",
+      "shortDescription": "Keep critical circuits running through grid outages.",
+      "description": "Keep critical circuits running through grid outages. Share your site layout and existing equipment details so our engineers can check compatibility, access and installation needs.",
+      "images": [
+        "/images/dg-cummins-750-installed.webp",
+        "/images/generator-detail.svg"
+      ],
+      "capacityKVA": 1500,
+      "phase": "Three phase",
+      "type": "Silent",
+      "fuelType": "Diesel",
+      "specs": [
+        { "label": "Configuration", "value": "1500 kVA" },
+        { "label": "Phase", "value": "Three phase" },
+        { "label": "Housing", "value": "Silent" }
+      ],
+      "features": ["Acoustic housing", "Site-specific installation planning"],
+      "applications": [
+        "Manufacturing",
+        "Commercial buildings",
+        "Residential societies"
+      ],
+      "isFeatured": false,
+      "seo": {},
+      "order": 29
     },
     {
       "name": "Cummins 30 kVA Gas Generator",
@@ -980,21 +1007,5 @@
       ]
     }
   ],
-  "testimonials": [
-    {
-      "name": "Facility manager",
-      "slug": "facility-manager",
-      "quote": "The team planned the generator delivery around our shift change."
-    },
-    {
-      "name": "Site engineer",
-      "slug": "site-engineer",
-      "quote": "We walked through the changeover test together before handover."
-    },
-    {
-      "name": "Society manager",
-      "slug": "society-manager",
-      "quote": "The maintenance schedule made it easier to plan our shutdowns."
-    }
-  ]
+  "testimonials": []
 }

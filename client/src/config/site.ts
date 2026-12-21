@@ -3,6 +3,8 @@ const brand = "RRR Engineering";
 export const site = {
   brand,
   name: brand + " Pvt. Ltd.",
+  founded: 2015,
+  portrait: "/images/mahendra-sharma.webp",
   director: "Mahendra Sharma",
   phones: [
     process.env.NEXT_PUBLIC_PRIMARY_PHONE || "+919811940703",

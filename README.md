@@ -1,3 +1,5 @@
+<img src="client/public/images/rrr-logo.png" width="144" alt="RRR Engineering" />
+
 # RRR Engineering Pvt. Ltd.
 
 Phase one comprises a Next.js 15 App Router site and an Express 5 API, both written in strict TypeScript. The repository uses npm workspaces. Run commands from the repository root with Node 22.16 or newer in the 22.x series.

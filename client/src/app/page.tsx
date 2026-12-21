@@ -1,3 +1,6 @@
+import { Founder } from "@/components/founder";
+import { Clients, Testimonials } from "@/components/clients";
+import { generatorBrands, range, ratings, sales } from "@/config/business";
 import { readFileSync } from "node:fs";
 import Link from "next/link";
 import { Boxes, Wrench, ArrowRight } from "lucide-react";
@@ -15,7 +18,7 @@ import { Card, Projects } from "@/components/catalog";
 export const revalidate = 300;
 export const metadata = seo(
   "Industrial Power Solutions in Noida",
-  "DG set supplier in Noida for 5 to 1010 kVA generators, panels, installation and AMC.",
+  `DG set supplier in Noida for ${range} generators, panels, installation and AMC.`,
   "/",
 );
 export default async function Home() {
@@ -33,29 +36,21 @@ export default async function Home() {
           "utf8",
         ).replace(/^<svg[^>]*>|<\/svg>$/g, "")}
       />
-      <div className="brands">
+      <section className="brands" aria-label="Generator brands">
         <div className="wrap">
-          <b>Supplied brands</b>
-          <div>
-            {[0, 1].map((i) => (
-              <div className="track" key={i} aria-hidden={!!i}>
-                {[
-                  "Cummins",
-                  "Kirloskar",
-                  "Ashok Leyland",
-                  "Mahindra Powerol",
-                  "Sterling",
-                  "KOEL",
-                  "Servostar",
-                  "ABB",
-                ].map((n) => (
-                  <span key={n}>{n}</span>
-                ))}
-              </div>
+          <b>Generator brands</b>
+          <div className="generatorMakes">
+            {generatorBrands.map((brand) => (
+              <Link
+                key={brand}
+                href={"/products?brand=" + encodeURIComponent(brand)}
+              >
+                {brand}
+              </Link>
             ))}
           </div>
         </div>
-      </div>
+      </section>
       <div className="wrap sell grid md:grid-cols-2 gap-6">
         {["We Sell", "We Serve"].map((name, i) => (
           <Link
@@ -97,25 +92,28 @@ export default async function Home() {
       <div className="band">
         <div className="wrap flex flex-wrap justify-around gap-8 text-center">
           {[
-            [products.length, "Products"],
+            [sales.generators, "Generators sold"],
+            [sales.panels, "Panels sold"],
             [
               services.filter((s) => !s.description.startsWith("Subject"))
                 .length,
               "Core services",
             ],
-            [8, "Industries"],
-            [1010, "Maximum kVA"],
+
+            [ratings.max, "Maximum kVA"],
           ].map(([n, l]) => (
             <div key={l}>
               <h2>
                 <Count n={+n} />
+                {String(l).endsWith("sold") && "+"}
               </h2>
               {l}
             </div>
           ))}
         </div>
       </div>
-      <Section tag="Industries" title="Who we serve">
+      <Clients />
+      <Section soft tag="Industries" title="Who we serve">
         <div className="flex flex-wrap gap-3 mt-7">
           {industries.map((s) => (
             <Link key={s} className="pill" href="/industries">
@@ -124,22 +122,14 @@ export default async function Home() {
           ))}
         </div>
       </Section>
+      <Founder />
       <Timeline />
-      <Section title="Project gallery" tag="Illustrative projects">
-        <Projects rows={projects} preview />
-      </Section>
-      {!!reviews.length && (
-        <Section title="Sample testimonials" tag="Illustrative content" soft>
-          <Carousel wide label="testimonials">
-            {reviews.map((r) => (
-              <blockquote key={r.slug} className="card pad">
-                <h3>“{r.quote}”</h3>
-                <p>{r.name}</p>
-              </blockquote>
-            ))}
-          </Carousel>
+      {!!projects.length && (
+        <Section title="Project gallery" tag="Illustrative projects">
+          <Projects rows={projects} preview />
         </Section>
       )}
+      <Testimonials reviews={reviews} />
       <FAQ />
     </>
   );

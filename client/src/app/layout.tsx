@@ -55,6 +55,13 @@ export default async function Layout({
               "@type": "LocalBusiness",
               name: site.name,
               alternateName: site.brand,
+              foundingDate: String(site.founded),
+              founder: {
+                "@type": "Person",
+                name: site.director,
+                jobTitle: "Founder and Director",
+                image: new URL(site.portrait, site.url).href,
+              },
               logo: new URL("/images/rrr-logo.png", site.url).href,
               url: site.url,
               telephone: site.phones[0],

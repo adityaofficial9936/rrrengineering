@@ -46,7 +46,11 @@ export const catalog = {
     after: String,
     images: [String],
   }),
-  testimonials: make("Testimonial", { ...common, quote: String }),
+  testimonials: make("Testimonial", {
+    ...common,
+    quote: String,
+    approved: { type: Boolean, default: false },
+  }),
   settings: make("Settings", {
     ...common,
     phones: [String],

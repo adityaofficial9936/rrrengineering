@@ -1,32 +1,33 @@
-import { Head, seo, Timeline } from "@/components/sections";
+import { sales, range, generatorBrands } from "@/config/business";
+import { seo, Timeline } from "@/components/sections";
+import { Founder } from "@/components/founder";
 import { site } from "@/config/site";
 import { Picture } from "@/components/catalog";
 export const metadata = seo(
   "About us",
-  "Meet the Noida team behind our power and instrumentation projects.",
+  `Founded in ${site.founded} by ${site.director}, ${site.brand} provides generator and electrical services from Noida.`,
   "/about",
 );
 export default function Page() {
   return (
     <>
-      <Head
-        title={"About " + site.name}
-        subtitle="Based in Sector 45, Noida, our engineers bring electrical, instrumentation and power project experience to each installation."
-      />
+      <Founder about />
       <div className="wrap section grid md:grid-cols-2 gap-10">
         <div>
           <Picture
             src="/images/panels-amf-distribution-row.webp"
             name="Row of electrical control panels"
           />
-          <h3>Director’s note · {site.director}</h3>
-          <p>
-            Our priority is to understand your load, agree on a practical
-            delivery schedule and stay available after commissioning.
-          </p>
         </div>
         <div className="prose">
-          <h2>Our mission</h2>
+          <h2>Our track record</h2>
+          <p>
+            We’ve sold over {sales.generators.toLocaleString("en-IN")}{" "}
+            generators and over {sales.panels} electrical panels. Our {range}{" "}
+            generator range includes {generatorBrands.slice(0, -1).join(", ")}{" "}
+            and {generatorBrands.at(-1)}.
+          </p>
+          <h3>Our mission</h3>
           <p>
             Make reliable backup power easier to plan, install and maintain
             through one engineering team.
