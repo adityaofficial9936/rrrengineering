@@ -26,7 +26,7 @@ export default function Nav({
   const path = usePathname(),
     [menu, set] = useState(""),
     [drawer, toggle] = useState(false),
-    [scroll, move] = useState(""),
+    [compact, setCompact] = useState(false),
     [hover, over] = useState("");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined),
     { scrollYProgress } = useScroll();
@@ -40,16 +40,11 @@ export default function Nav({
     over("");
   }, [path]);
   useEffect(() => {
-    let last = 0;
     function update() {
-      if (Math.abs(scrollY - last) > 6) {
-        move(
-          scrollY > 90 && scrollY > last ? "hide" : scrollY > 30 ? "small" : "",
-        );
-        last = scrollY;
-      }
+      setCompact(window.scrollY > 30);
     }
-    window.addEventListener("scroll", update);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
   }, []);
   const buttons = (
@@ -153,7 +148,7 @@ export default function Nav({
   }
   return (
     <MotionConfig reducedMotion="user">
-      <header className={drawer || menu ? "" : scroll}>
+      <header className={compact && !drawer && !menu ? "small" : ""}>
         <motion.div className="progress" style={{ scaleX: scrollYProgress }} />
         <div className="wrap flex items-center justify-between">
           <Logo />

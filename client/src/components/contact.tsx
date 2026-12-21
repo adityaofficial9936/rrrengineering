@@ -104,17 +104,35 @@ export function ProductActions({ product: p }: { product: Product }) {
   );
 }
 export function Floating() {
+  const bubble = useRef<HTMLButtonElement>(null);
+  const startChat = useRef<HTMLAnchorElement>(null);
   const path = usePathname(),
     [open, set] = useState(""),
     [up, show] = useState(false);
   useEffect(() => set(""), [path]);
   useEffect(() => {
+    if (open !== "chat") return;
+    function dismissChat(event: MouseEvent) {
+      const target = event.target;
+      if (!(target instanceof Node)) return;
+      if (
+        bubble.current?.contains(target) ||
+        startChat.current?.contains(target)
+      )
+        return;
+      set("");
+    }
+    document.addEventListener("click", dismissChat, true);
+    return () => document.removeEventListener("click", dismissChat, true);
+  }, [open]);
+  useEffect(() => {
     const click = (e: MouseEvent) => {
-      const href = (e.target as Element).closest("a")?.href || "";
+      const link = (e.target as Element).closest("a");
+      const href = link?.href || "";
       if (href.startsWith("https://wa.me/")) {
         sessionStorage.contacted = "1";
         track("whatsapp_click");
-        set("");
+        if (link !== startChat.current) set("");
       }
       if (href.startsWith("tel:")) track("call_click");
     };
@@ -181,7 +199,11 @@ export function Floating() {
               <p className="my-3">
                 What do you need to power? I’ll reply as soon as I’m available.
               </p>
-              <a className="btn green" href={wa(undefined, path)}>
+              <a
+                ref={startChat}
+                className="btn green"
+                href={wa(undefined, path)}
+              >
                 Start chat
               </a>
             </div>
@@ -202,7 +224,9 @@ export function Floating() {
             <Phone size={20} />
           </a>
           <button
+            ref={bubble}
             className="bubble"
+            aria-expanded={open === "chat"}
             aria-label="Chat with the owner"
             title="Chat with the owner"
             onClick={() => set(open ? "" : "chat")}

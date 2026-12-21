@@ -84,9 +84,6 @@ header.small .wrap {
 header.small {
   box-shadow: var(--shadow);
 }
-header.hide:not(:focus-within) {
-  transform: translateY(-101%);
-}
 .progress {
   background: var(--amber);
   height: 3px;
