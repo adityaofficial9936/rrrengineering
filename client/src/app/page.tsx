@@ -39,14 +39,23 @@ export default async function Home() {
       <section className="brands" aria-label="Generator brands">
         <div className="wrap">
           <b>Generator brands</b>
-          <div className="generatorMakes">
-            {generatorBrands.map((brand) => (
-              <Link
-                key={brand}
-                href={"/products?brand=" + encodeURIComponent(brand)}
+          <div className="brandWindow">
+            {[false, true].map((duplicate) => (
+              <div
+                className="generatorMakes"
+                key={duplicate ? "repeat" : "original"}
+                aria-hidden={duplicate || undefined}
               >
-                {brand}
-              </Link>
+                {generatorBrands.map((brand) => (
+                  <Link
+                    key={brand}
+                    tabIndex={duplicate ? -1 : undefined}
+                    href={"/products?brand=" + encodeURIComponent(brand)}
+                  >
+                    {brand}
+                  </Link>
+                ))}
+              </div>
             ))}
           </div>
         </div>
