@@ -1,5 +1,20 @@
 const brand = "RRR Engineering";
 
+function publicSiteOrigin(value?: string) {
+  const fallback = "https://www.rrrengineeringpvtltd.com";
+  if (!value) return fallback;
+
+  try {
+    const { protocol, hostname, origin } = new URL(value);
+    const local = /(^|\.)localhost\.?$|^127\.|^0\.0\.0\.0$|^\[::1\]$/.test(
+      hostname,
+    );
+    return protocol === "https:" && !local ? origin : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 export const site = {
   brand,
   name: brand + " Pvt. Ltd.",
@@ -18,6 +33,6 @@ export const site = {
   address:
     "Chauhan Complex, Village Sadarpur, Pandit Wali Gali, Sector 45, Near Balaji Temple, Noida, G.B. Nagar, 201301",
   hours: "Please call to confirm visiting hours.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3077",
+  url: publicSiteOrigin(process.env.NEXT_PUBLIC_SITE_URL),
   nav: ["Home", "About", "Products", "Services", "Work", "Contact"],
 };
