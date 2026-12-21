@@ -55,6 +55,7 @@ export default async function Layout({
               "@type": "LocalBusiness",
               name: site.name,
               alternateName: site.brand,
+              logo: new URL("/images/rrr-logo.png", site.url).href,
               url: site.url,
               telephone: site.phones[0],
               email: site.emails[0],

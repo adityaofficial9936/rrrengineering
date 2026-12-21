@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -8,16 +9,9 @@ import { site } from "@/config/site";
 import { Call, Modal, Whats } from "./contact";
 import { wa } from "@/lib/whatsapp";
 export function Logo() {
-  const words = site.brand.split(" ");
   return (
     <Link className="logo" href="/">
-      <svg aria-hidden="true" width="46" height="50" viewBox="0 0 48 52">
-        <path fill="#0b2340" d="M24 0 46 12V38L24 51 2 38V12Z" />
-        <path fill="#ffb400" d="M28 2 9 30H22L18 50 39 20H25Z" />
-      </svg>
-      <span>
-        {words.slice(0, -1).join(" ")} <small>{words.at(-1)}</small>
-      </span>
+      <Image src="/images/rrr-logo.png" alt={site.brand} width={96} height={65} priority />
     </Link>
   );
 }

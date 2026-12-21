@@ -211,7 +211,7 @@ export function seo(title: string, description: string, path: string) {
       title: title + " | " + site.name,
       description,
       url: path,
-      images: ["/images/generator.svg"],
+      images: ["/images/rrr-logo.png"],
     },
   };
 }
