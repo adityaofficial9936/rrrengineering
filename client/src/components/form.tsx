@@ -62,7 +62,18 @@ export function Form({ interest = "" }: { interest?: string }) {
         }
       })}
     >
-      <h3>Send an enquiry</h3>
+      {path === "/contact" ? (
+        <>
+          <h2 className="text-2xl">Request a quote</h2>
+          <p className="mt-2 text-sm">
+            For a new generator, share the kVA rating or list the equipment you
+            need to power. For service, include the model and describe the
+            fault.
+          </p>
+        </>
+      ) : (
+        <h3>Send an enquiry</h3>
+      )}
       <input hidden tabIndex={-1} autoComplete="off" {...register("website")} />
       <div className="grid sm:grid-cols-2 gap-3 my-5">
         {Object.entries(fields).map(([key, title]) => {

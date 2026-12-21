@@ -23,8 +23,9 @@ export const site = {
   director: "Mahendra Sharma",
   phones: [
     process.env.NEXT_PUBLIC_PRIMARY_PHONE || "+919811940703",
+    process.env.NEXT_PUBLIC_OFFICE_PHONE || "+919456222703",
     process.env.NEXT_PUBLIC_SECONDARY_PHONE || "+919266113703",
-    process.env.NEXT_PUBLIC_ALTERNATE_PHONE || "+919999109237",
+    process.env.NEXT_PUBLIC_ADDITIONAL_PHONE || "+919266114954",
   ],
   wa: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919811940703",
   emails: [
