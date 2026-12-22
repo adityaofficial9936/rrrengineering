@@ -107,6 +107,7 @@ export default function Page() {
                 <strong>Noida office</strong>
                 <p className="mt-1 text-sm">{site.address}</p>
                 <p className="text-sm">{site.hours}</p>
+                <p className="mt-1 text-sm font-semibold">GSTIN: {site.gst}</p>
                 <a
                   href={
                     "https://www.google.com/maps/search/?api=1&query=" +

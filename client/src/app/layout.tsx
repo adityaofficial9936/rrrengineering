@@ -89,6 +89,7 @@ export default async function Layout({
             <Logo />
             <p className="mt-5 font-semibold">{site.name}</p>
             <p>{site.address}</p>
+            <p className="mt-2 text-sm">GSTIN: {site.gst}</p>
           </div>
           <div className="grid grid-cols-2">
             {[...site.nav, "Industries"].map((n) => (

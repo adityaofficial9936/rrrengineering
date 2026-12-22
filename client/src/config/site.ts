@@ -18,7 +18,8 @@ function publicSiteOrigin(value?: string) {
 export const site = {
   brand,
   name: brand + " Pvt. Ltd.",
-  founded: 2015,
+  founded: 2025,
+  gst: "09AAOCR9344M1ZF",
   portrait: "/images/mahendra-sharma.webp",
   director: "Mahendra Sharma",
   phones: [

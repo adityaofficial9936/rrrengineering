@@ -35,6 +35,7 @@ export default function Page() {
               Based in Noida, our engineers supply and install generators,
               design electrical panels and maintain backup power systems.
             </p>
+            <p className="text-sm font-semibold">GSTIN: {site.gst}</p>
             <div className="actions">
               <Link className="btn" href="/contact">
                 Talk to our team <ArrowRight size={17} />
