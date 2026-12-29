@@ -36,7 +36,7 @@ export default async function Page(props: Props) {
       <Head title={p.name} subtitle={p.shortDescription} root="Products" />
       <div className="wrap section grid lg:grid-cols-2 gap-10">
         <div className="min-w-0">
-          <Gallery {...p} />
+          <Gallery {...p} name={p.imageAlt || p.name} />
           <div className="stickyActions">
             <ProductActions product={p} />
           </div>
@@ -57,11 +57,16 @@ export default async function Page(props: Props) {
               ))}
             </tbody>
           </table>
-          <h3>Features</h3>
+          {p.features.length > 0 && <h3>Features</h3>}
           <p>{p.features.join(" • ")}</p>
-          <h3>Applications</h3>
+          {p.applications.length > 0 && <h3>Applications</h3>}
           <p>{p.applications.join(", ")}</p>
           <p>{p.description}</p>
+          {p.brochure && (
+            <a className="link" href={p.brochure} download>
+              Download product brochure (PDF)
+            </a>
+          )}
         </div>
       </div>
       <Section tag="Explore more" title="Related products" soft>

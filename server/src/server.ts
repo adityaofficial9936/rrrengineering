@@ -8,6 +8,7 @@ import rateLimit from "express-rate-limit";
 import mongoose from "mongoose";
 import { ZodError } from "zod";
 import router, { limited } from "./routes/public";
+import admin, { scheduleReminders } from "./routes/admin";
 const app = express();
 if (process.env.PROXY_HOPS)
   app.set("trust proxy", Number(process.env.PROXY_HOPS));
@@ -19,8 +20,13 @@ app.use(
   compression(),
   morgan(":method :status :response-time ms"),
   rateLimit({ windowMs: 60000, limit: 300, message: limited }),
-  express.json({ limit: "16kb" }),
+  express.json({ limit: "64kb" }),
 );
+app.get("/readyz", (_, res) => {
+  const ready = mongoose.connection.readyState === 1;
+  res.status(ready ? 200 : 503).json({ ready });
+});
+app.use("/admin", admin);
 app.use("/api/v1", router);
 app.use((_, res) =>
   res.status(404).json({ success: false, data: null, message: "Not found" }),
@@ -35,12 +41,13 @@ const error: ErrorRequestHandler = (err, _req, res, _next) => {
   });
 };
 app.use(error);
-mongoose
-  .connect(process.env.MONGODB_URI!)
-  .then(() =>
-    app.listen(
-      Number(process.env.PORT || 5051),
-      process.env.HOST || "0.0.0.0",
-      () => console.log("API ready"),
-    ),
-  );
+mongoose.connect(process.env.MONGODB_URI!).then(() =>
+  app.listen(
+    Number(process.env.PORT || 5051),
+    process.env.HOST || "0.0.0.0",
+    () => {
+      scheduleReminders();
+      console.log("API ready");
+    },
+  ),
+);

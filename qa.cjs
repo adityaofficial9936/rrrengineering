@@ -82,6 +82,7 @@ const { chromium } = require("playwright");
           interest: "Testing only",
         }))
           await page.fill("[name=" + name + "]", v);
+        await page.getByText("Review enquiry").click();
         await page.getByText("Submit enquiry").click();
         await page.waitForTimeout(800);
         await page

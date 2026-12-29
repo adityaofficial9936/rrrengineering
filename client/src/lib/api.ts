@@ -6,6 +6,8 @@ import {
 import data from "@/data/catalog.json";
 export type Product = (typeof data.products)[number] & {
   createdAt?: string;
+  brochure?: string;
+  imageAlt?: string;
   seo: { title?: string; description?: string };
 };
 export type Service = (typeof data.services)[number];

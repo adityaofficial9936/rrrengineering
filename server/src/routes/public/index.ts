@@ -1,3 +1,4 @@
+import { serveFile } from "../admin/products";
 import {
   generatorBrands,
   generatorCategories,
@@ -6,13 +7,12 @@ import {
 import { Router, Response, RequestHandler } from "express";
 import rateLimit from "express-rate-limit";
 import { z } from "zod";
-import mail from "nodemailer";
+import { send, ready } from "../../mail";
 import { catalog, Enquiry } from "../../models";
 import { schema } from "../../../../client/src/lib/schema";
-const router = Router(),
-  env = process.env;
+const router = Router();
 const active = { isActive: true },
-  projection = "-createdBy -updatedBy -__v";
+  projection = "-createdBy -updatedBy -__v -draft -archived";
 const availableProducts = {
   ...active,
   $or: [
@@ -30,6 +30,7 @@ const wrap =
   (req, res, next) => {
     Promise.resolve(fn(req, res, next)).catch(next);
   };
+router.get("/media/:id", serveFile());
 router.get("/health", (_, res) => ok(res, { status: "up" }));
 const str = z.string().max(120).optional(),
   num = z.coerce.number().nonnegative().optional();
@@ -62,7 +63,7 @@ router.get(
     const [items, total] = await Promise.all([
       catalog.products
         .find(filter, projection)
-        .sort(sort === "newest" ? "-createdAt" : "order")
+        .sort(sort === "newest" ? "-createdAt _id" : "order _id")
         .skip((page - 1) * limit)
         .limit(limit),
       catalog.products.countDocuments(filter),
@@ -135,21 +136,20 @@ router.post(
     const lead = schema.parse(req.body);
     await new Enquiry(lead).save();
     ok(res.status(201), { saved: true });
-    if (env.EMAIL_ENABLED === "true")
-      mail
-        .createTransport({
-          host: env.SMTP_HOST,
-          port: 587,
-          requireTLS: true,
-          auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
-        })
-        .sendMail({
-          from: env.SMTP_USER,
-          to: env.NOTIFY_EMAIL,
-          subject: "New website enquiry",
-          text: JSON.stringify(lead, null, 2),
-        })
-        .catch(() => console.error("Notification failed"));
+    if (ready()) {
+      if (process.env.NOTIFY_EMAIL)
+        void send(
+          process.env.NOTIFY_EMAIL,
+          "New website enquiry",
+          JSON.stringify(lead, null, 2),
+        ).catch(() => console.error("Staff notification failed"));
+      if (lead.email)
+        void send(
+          lead.email,
+          "RRR Engineering | Enquiry received",
+          "Thank you for contacting RRR Engineering Pvt. Ltd. We received your enquiry. Our team will review your requirements and contact you. This acknowledgement is not a quotation.",
+        ).catch(() => console.error("Customer acknowledgement failed"));
+    }
   }),
 );
 export default router;

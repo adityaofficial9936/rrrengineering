@@ -28,6 +28,7 @@ export function Form({ interest = "" }: { interest?: string }) {
     defaultValues: { interest, website: "" },
   });
   const [state, set] = useState("");
+  const [review, setReview] = useState(false);
   const values = watch();
   const message = Object.entries(fields)
     .map(([key, name]) =>
@@ -46,6 +47,10 @@ export function Form({ interest = "" }: { interest?: string }) {
   return (
     <form
       onSubmit={handleSubmit(async (lead) => {
+        if (!review) {
+          setReview(true);
+          return;
+        }
         try {
           const r = await fetch(api + "/enquiries", {
             method: "POST",
@@ -75,7 +80,21 @@ export function Form({ interest = "" }: { interest?: string }) {
         <h3>Send an enquiry</h3>
       )}
       <input hidden tabIndex={-1} autoComplete="off" {...register("website")} />
-      <div className="grid sm:grid-cols-2 gap-3 my-5">
+      {review && (
+        <section className="my-5">
+          <h3>Review your enquiry</h3>
+          <p className="whitespace-pre-wrap break-words">{message}</p>
+          <button
+            type="button"
+            className="link"
+            disabled={isSubmitting}
+            onClick={() => setReview(false)}
+          >
+            Edit details
+          </button>
+        </section>
+      )}
+      <div className={review ? "hidden" : "grid sm:grid-cols-2 gap-3 my-5"}>
         {Object.entries(fields).map(([key, title]) => {
           const k = key as keyof Lead;
           return (
@@ -101,7 +120,11 @@ export function Form({ interest = "" }: { interest?: string }) {
       <div className="actions">
         <button className="btn" disabled={isSubmitting}>
           <Send size={16} />
-          {isSubmitting ? "Sending…" : "Submit enquiry"}
+          {isSubmitting
+            ? "Sending…"
+            : review
+              ? "Submit enquiry"
+              : "Review enquiry"}
         </button>
         <a
           href={wa("Hello, please contact me.\n" + message, path)}

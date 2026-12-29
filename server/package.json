@@ -2,14 +2,26 @@
   "name": "server",
   "private": true,
   "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "test:screens": "node test/screens.cjs",
+    "backup": "node scripts/database.mjs backup",
+    "verify-backup": "node scripts/database.mjs verify",
     "dev": "tsx watch src/server.ts",
     "seed": "tsx src/seed/seed.ts",
     "build": "tsc",
     "start": "node dist/server/src/server.js"
   },
   "dependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pdfkit": "^0.17.7",
     "compression": "^1.8.1",
     "cors": "^2.8.6",
+    "csv-parse": "^7.0.3",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.5",
@@ -17,13 +29,9 @@
     "mongoose": "^9.13.4",
     "morgan": "^1.11.0",
     "nodemailer": "^10.6.6",
-    "zod": "^4.6.7",
-    "@types/node": "^26.6.12",
-    "@types/express": "^5.0.6",
-    "@types/compression": "^1.8.1",
-    "@types/cors": "^2.8.19",
-    "@types/morgan": "^1.9.10",
-    "@types/nodemailer": "^8.0.2",
-    "typescript": "^5.9.3"
+    "pdfkit": "^0.19.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
   }
 }
