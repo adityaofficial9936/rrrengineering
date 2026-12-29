@@ -2,12 +2,16 @@ module.exports = {
   outputFileTracingRoot: require("path").resolve(__dirname, ".."),
   devIndicators: false,
   experimental: { cpus: 3 },
-  async redirects() {
+  async rewrites() {
+    const portal = "https://rrrengineering.onrender.com/admin";
     return [
       {
         source: "/admin",
-        destination: "https://rrrengineering.onrender.com/admin/",
-        permanent: false,
+        destination: `${portal}/index.html`,
+      },
+      {
+        source: "/admin/:path+",
+        destination: `${portal}/:path+`,
       },
     ];
   },
